@@ -1,34 +1,35 @@
 import React from 'react'
-import { Github,ExternalLink } from 'lucide-react'
+import { Github } from 'lucide-react'
 const projects = [
 	{
 		id: 1,
-		title: "SaaS Landing Page",
-		description: "A beautiful landing page app using React and Tailwind.",
-		image: "/projects/project1.png",
-		tags: ["React", "TailwindCSS", "Supabase"],
-		demoUrl: "#",
-		githubUrl: "#",
+		title: "CapitalSense",
+		subtitle: "AI Cash Flow Intelligence Platform",
+		description:
+			"End-to-end fintech backend for ingesting multi-source financial documents, scoring cash-flow decisions, and returning explainable outputs.",
+		image: "/projects/project2.png",
+		tags: ["Flutter", "FastAPI", "PostgreSQL", "OCR", "n8n"],
+		githubUrl: "https://github.com/sasvat007/CAPITALSENSE",
 	},
 	{
 		id: 2,
-		title: "Orbit Analytics Dashboard",
+		title: "Resume Analyzer",
+		subtitle: "RAG-based Matching Service",
 		description:
-			"Interactive analytics dashboard with data visualization and filtering capabilities.",
-		image: "/projects/project2.png",
-		tags: ["TypeScript", "D3.js", "Next.js"],
-		demoUrl: "#",
-		githubUrl: "#",
+			"FastAPI service for semantic resume-to-job matching with retrieval, scoring, and LLM-driven skill-gap suggestions.",
+		image: "/projects/project1.png",
+		tags: ["FastAPI", "Python", "RAG", "Embeddings", "LLM APIs"],
+		githubUrl: "https://github.com/sailesh-12/ai-resume-analyzer",
 	},
 	{
 		id: 3,
-		title: "E-commerce Platform",
+		title: "Financial Risk Analysis Platform",
+		subtitle: "Predictive Risk Modeling",
 		description:
-			"Full-featured e-commerce platform with user authentication and payment processing.",
+			"Risk analysis pipeline with XGBoost feature engineering and Neo4j-backed graph relationships for deeper financial pattern discovery.",
 		image: "/projects/project3.png",
-		tags: ["React", "Node.js", "Stripe"],
-		demoUrl: "#",
-		githubUrl: "#",
+		tags: ["Python", "XGBoost", "Neo4j"],
+		githubUrl: "https://github.com/sailesh-12/gdg_open_build",
 	}
 ]
 
@@ -42,8 +43,7 @@ const ProjectSection = () => {
 				</h2>
 
 				<p className='text-center text-muted-foreground  mb-12 max-w-2xl mx-auto'>
-					Here are some of my recent projects. Each project was carefully
-					crafted with attention to detail, performance, and user experience.
+					Here are projects that reflect SDE-focused work: scalable systems, efficient algorithms, server-side engineering, actionable insights, and reliable software delivery with a strong ownership mindset.
 				</p>
 
 				<div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
@@ -63,33 +63,33 @@ const ProjectSection = () => {
 							<div className="p-6">
 								<div className="flex flex-wrap  gap-2 mb-4">
 									{project.tags.map((tag) => (
-										<span className="px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary-foreground">
+										<span
+											key={tag}
+											className="px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary-foreground"
+										>
 											{tag}
 										</span>
 									))}
 								</div>
 
-								<h3 className="text-xl font-semibold mb-1"> {project.title}</h3>
+								<h3 className="text-xl font-semibold mb-1">{project.title}</h3>
+								<p className="text-sm text-primary font-medium mb-3">
+									{project.subtitle}
+								</p>
 								<p className="text-muted-foreground text-sm mb-4">
 									{project.description}
 								</p>
 								<div className="flex justify-between items-center">
-									<div className="flex space-x-3">
-										<a
-											href={project.demoUrl}
-											target="_blank"
-											className="text-foreground/80 hover:text-primary transition-colors duration-300"
-										>
-											<ExternalLink size={20} />
-										</a>
-										<a
-											href={project.githubUrl}
-											target="_blank"
-											className="text-foreground/80 hover:text-primary transition-colors duration-300"
-										>
-											<Github size={20} />
-										</a>
-									</div>
+									<a
+										href={project.githubUrl}
+										target="_blank"
+										rel="noreferrer"
+										aria-label={`Open ${project.title} on GitHub`}
+										className="inline-flex items-center gap-2 text-foreground/80 hover:text-primary transition-colors duration-300"
+									>
+										<Github size={20} />
+										<span className="text-sm font-medium">GitHub</span>
+									</a>
 								</div>
 							</div>
 						</div>

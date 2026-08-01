@@ -6,7 +6,6 @@ import HeroSection from '../Components/HeroSection.jsx'
 import AboutMe from '../Components/AboutMe.jsx'
 import Skills from '../Components/Skills.jsx'
 import ProjectSection from '../Components/ProjectSection.jsx'
-import Contact from '../Components/Contact.jsx'
 import Footer from './Footer.jsx'
 const Home = () => {
   return (
@@ -29,7 +28,6 @@ const Home = () => {
 			<AboutMe/>
 			<Skills/>
 			<ProjectSection/>
-			<Contact/>
 		</main>
 
 

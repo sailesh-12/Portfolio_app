@@ -2,7 +2,7 @@ import React from 'react'
 import { Briefcase,User,Code } from 'lucide-react'
 const AboutMe = () => {
 	return (
-		<section id="#about" className='px-4 py-24 relative'>
+		<section id="about" className='px-4 py-24 relative'>
 			{" "}
 			<div className='container mx-auto max-w-5xl'>
 				<h2 className='text-3xl md:text-4xl font-bold mb-12 text-center'>
@@ -11,19 +11,19 @@ const AboutMe = () => {
 
 				<div className='grid grid-cols-1 md:grid-cols-2 items-center '>
 					<div className=''>
-						<h3 className='text-2xl font-bold '>Passionate Web developer & Tech Enthusiast</h3>
+						<h3 className='text-2xl font-bold '>Software Developer focused on scalable systems</h3>
 						<p className='text-muted-foreground mt-5'>
-							I am currently pursuing my B.Tech in Cybersecurity, where I’ve been actively exploring the world of technology, software development, and digital security. My academic journey has equipped me with a strong foundation in both theoretical concepts and hands-on problem solving.
+							I am currently pursuing my B.Tech in Cybersecurity, where I’ve been building a strong foundation in computer science fundamentals, problem solving, and software engineering. I like designing reliable systems, writing efficient algorithms, and turning ambiguous ideas into practical solutions.
 						</p>
 
 						<p className='text-muted-foreground mt-5'>
-							As a student, I've taken a keen interest in frontend development, constantly working on projects that blend creativity with code. From building responsive websites to exploring React and Tailwind CSS, I’ve enjoyed turning ideas into interactive web experiences.
+							My work spans frontend development, server-side programming, automation, and real-time quality monitoring. I enjoy using LLMs and AI coding tools to prototype faster, improve iteration speed, and deliver software services and applications with real ownership.
 						</p>
 					</div>
 					<div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
-						<a href="#contact" className="cosmic-button">
+						<a href="#projects" className="cosmic-button">
 							{" "}
-							Get In Touch
+							View Projects
 						</a>
 
 						<a
@@ -41,10 +41,9 @@ const AboutMe = () => {
 								<Code className="h-9 w-9 text-primary" />
 							</div>
 							<div className="text-left">
-								<h4 className="font-semibold text-lg"> Web Development</h4>
+								<h4 className="font-semibold text-lg">Scalable Web Development</h4>
 								<p className="text-muted-foreground">
-									Creating responsive websites and web applications with
-									modern frameworks.
+									Building responsive, reliable web applications with modern frameworks, clean architecture, and performance in mind.
 								</p>
 							</div>
 						</div>
@@ -55,10 +54,9 @@ const AboutMe = () => {
 								<User className="h-6 w-6 text-primary" />
 							</div>
 							<div className="text-left">
-								<h4 className="font-semibold text-lg">UI/UX Design</h4>
+								<h4 className="font-semibold text-lg">Problem Solving & Ownership</h4>
 								<p className="text-muted-foreground">
-									Designing intuitive user interfaces and seamless user
-									experiences.
+									Breaking down ambiguous problems, collaborating with stakeholders, and shipping solutions end-to-end with a high-iteration mindset.
 								</p>
 							</div>
 						</div>
@@ -70,10 +68,9 @@ const AboutMe = () => {
 							</div>
 
 							<div className="text-left">
-								<h4 className="font-semibold text-lg">Project Management</h4>
+								<h4 className="font-semibold text-lg">Automation & Quality Monitoring</h4>
 								<p className="text-muted-foreground">
-									Leading projects from conception to completion with agile
-									methodologies.
+									Building automation frameworks, real-time monitoring, and reliable feedback loops to improve system quality continuously.
 								</p>
 							</div>
 						</div>

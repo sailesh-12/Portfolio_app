@@ -10,7 +10,7 @@ const HeroSection = () => {
 						<span className='text-primary opacity-0 animate-fade-in-delay-1'>Sailesh <br/>{" "}</span>
 					</h1>
 					<p className='text-lg md:text-xl mt-5 mb-5 text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-1'>
-					I focus on creating visually appealing designs that not only look good but also offer smooth user interactions and accessibility.
+					SDE aspirant building scalable, reliable software systems with strong CS fundamentals, data structures and algorithms, automation, and AI-native workflows. I enjoy owning projects end-to-end, iterating fast, and shipping clean user-facing products.
 					</p>
 					<div>
 						<a href="#projects" className='cosmic-button mt-5'>
