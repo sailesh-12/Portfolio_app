@@ -1,5 +1,5 @@
 import React from 'react'
-import { Briefcase,User,Code } from 'lucide-react'
+import { Briefcase,User,Code,Download } from 'lucide-react'
 const AboutMe = () => {
 	return (
 		<section id="about" className='px-4 py-24 relative'>
@@ -27,9 +27,11 @@ const AboutMe = () => {
 						</a>
 
 						<a
-							href=""
-							className="px-6  py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
+							href="/projects/sample_reference_resume.pdf"
+							download
+							className="flex items-center justify-center gap-2 rounded-full border border-primary px-6 py-2 text-primary transition-colors duration-300 hover:bg-primary/10"
 						>
+							<Download size={16} aria-hidden="true" />
 							Download CV
 						</a>
 					</div>
