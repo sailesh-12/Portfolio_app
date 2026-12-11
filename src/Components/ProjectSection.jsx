@@ -9,7 +9,7 @@ const projects = [
 			"End-to-end fintech backend for ingesting multi-source financial documents, scoring cash-flow decisions, and returning explainable outputs.",
 		image: "/projects/project2.png",
 		tags: ["Flutter", "FastAPI", "PostgreSQL", "OCR", "n8n"],
-		githubUrl: "https://github.com/sasvat007/CAPITALSENSE",
+		githubUrl: "https://github.com/sasvat007/capital-sense",
 	},
 	{
 		id: 2,
