@@ -10,18 +10,14 @@ import Footer from './Footer.jsx'
 const Home = () => {
   return (
 	<div className='min-h-screen bg-background text-foreground overflow-x-hidden '>
-		{/* theme toggle */}
 
 		<ThemeTOGGLE/>
 
-		{/* BACKGROUND EFFECTS */}
 		<StarBackground />
 
-		{/* Navbar */}
 		
 		<Navbar/>
 
-		{/* Main content */}
 
 		<main>
 			<HeroSection/>
@@ -31,7 +27,6 @@ const Home = () => {
 		</main>
 
 
-		{/* Footer */}
 		<Footer/>
 	</div>
   )
